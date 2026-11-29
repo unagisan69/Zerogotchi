@@ -10,6 +10,11 @@ version heading when publishing a release.
 
 ## Unreleased
 
+## [0.4.27](https://github.com/unagisan69/Zerogotchi/releases/tag/v0.4.27)
+
+- Fix background uploads stuck pending when launched through the stock launcher or `/usr/bin/zerogotchi`: resolve the application symlink before locating the upload worker. Existing queued jobs and payloads remain intact.
+- Fix the startup update check using the same resolved helper path. Add subprocess regression coverage for both packaged symlinks, startup update discovery, and an isolated pending-to-sent queue job.
+
 ## [0.4.26](https://github.com/unagisan69/Zerogotchi/releases/tag/v0.4.26)
 
 - Add Settings → GPS Source for the existing GNSS HAT/Cap and M5Stack GPS/BDS Unit v1.1 (U032-V11) on Grove. Configure 115200 8N1, UART routing, and Grove 5V power; restore original Grove controls and serial settings on exit.

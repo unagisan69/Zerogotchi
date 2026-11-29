@@ -403,7 +403,9 @@ WiGLE and WDG Wars have separate jobs even when you choose **Upload to All**.
 MeshCore exports and consented OnlineHashCrack submissions use the same queue.
 Auto queues hashes only after its existing upfront upload consent.
 
-Pending jobs survive app exit and restart. While Zerogotchi is open, they retry
+Pending jobs survive app exit and restart. Version 0.4.27 fixes worker lookup
+when launching through the stock launcher or `/usr/bin/zerogotchi`; existing
+pending jobs resume without recreating the queue. While Zerogotchi is open, they retry
 when internet access returns, including while a session is running or the
 display is asleep. Temporary connection and server failures use increasing
 retry delays. Authentication, privacy, and invalid-data failures need attention.

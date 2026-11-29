@@ -28,7 +28,7 @@ Download the package and checksum from the same release tag. Set `tag` to
 the version shown on the release page.
 
 ```sh
-tag=v0.4.26
+tag=v0.4.27
 curl -fLO "https://github.com/unagisan69/Zerogotchi/releases/download/$tag/zerogotchi_all.deb"
 curl -fLO "https://github.com/unagisan69/Zerogotchi/releases/download/$tag/SHA256SUMS.txt"
 sha256sum -c SHA256SUMS.txt
@@ -56,6 +56,15 @@ then **Check GPS**. See the [Grove wiring and shared-UART notes](guide.md#grove-
 A lit satellite icon means the selected receiver is sending valid NMEA;
 coordinates require a current fix. Stock `dialout` and `gpio` group access
 is required, as on the normal Cardputer user account.
+
+## Recover uploads affected by issue #3
+
+Upgrade to **0.4.27 or later** and reopen Zerogotchi. If an older version's
+startup update notification is missing, use **Update** in the main menu,
+the AppStore, or the manual install above. Pending jobs retain their saved
+payloads and retry while the app is open and online; no queue reset or
+re-import is required. Failed jobs still need **Upload queue → job → Retry upload**
+after correcting any credential or data error.
 
 ## Troubleshooting
 
