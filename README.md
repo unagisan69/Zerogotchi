@@ -61,3 +61,9 @@ The **built-in Wi-Fi adapter** supports scanning and Wardriving on the stock dri
 Use Auto and Manual WiFi Attack only on networks and equipment you own or are authorized to test. The optional [wifit3 companion](docs/companion.md) provides additional lab methods, including active PMKID association, WPS recovery, WEP, and experimental WPA3 downgrade.
 
 Zerogotchi and its bundled theme artwork are available under the [MIT License](LICENSE).
+
+## Donations
+
+If you enjoy Zerogotchi and would like to support development, Bitcoin donations are welcome.
+
+**BTC:** `bc1qfza9fgyrp7pe8kule4g690mhz7gavat8chqdu5`
