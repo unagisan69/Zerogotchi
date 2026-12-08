@@ -31,7 +31,7 @@ class Hat:
 HATS = {
     "rf2-v1": Hat("Kasiin RF 2in1 v1", 22, inputs=(23,)),
     "rf2-v2": Hat("Kasiin RF 2in1 v2", 15, inputs=(7,), outputs=((22, 1), (23, 0))),
-    "pingequa": Hat("Pingequa CC1101 + NRF24", 15, inputs=(7,), outputs=((22, 1), (23, 0))),
+    "pingequa": Hat("Pingequa CC1101 + NRF24", 14, inputs=(7,), outputs=((22, 1), (23, 0))),
     "m5-cap": Hat("M5Stack Cap CC1101", 7, inputs=(15,), outputs=((22, 1),),
                   band_switch=14, power=26),
 }

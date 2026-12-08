@@ -10,6 +10,10 @@ version heading when publishing a release.
 
 ## Unreleased
 
+## [0.4.28](https://github.com/unagisan69/Zerogotchi/releases/tag/v0.4.28)
+
+- Correct the Pingequa CC1101 + NRF24 profile to GPIO14 chip select and document its matching kernel SPI overlay separately from Kasiin v2. Both the app profile and boot configuration must match; reboot after changing the overlay. Fixes issue #4, with successful Monitor detection reported on the reporter's DIY hardware. Offline regression checks only locally; the device was unavailable.
+
 ## [0.4.27](https://github.com/unagisan69/Zerogotchi/releases/tag/v0.4.27)
 
 - Fix background uploads stuck pending when launched through the stock launcher or `/usr/bin/zerogotchi`: resolve the application symlink before locating the upload worker. Existing queued jobs and payloads remain intact.

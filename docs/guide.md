@@ -212,7 +212,7 @@ The host uses SPI0 SCLK=11, MOSI=10, and MISO=9.
 | --- | --- | --- | --- |
 | Kasiin RF 2in1 v1 | GPIO22, kernel CS1 | GDO0=23; physical CC1101/NRF24 switch | Tested on zero2 with CC1101 version 0x14 |
 | Kasiin RF 2in1 v2 | GPIO15, kernel CS1 | GDO0=7; NRF24 CS=22 held high and CE=23 held low | Documented pinout, hardware test pending |
-| Pingequa CC1101 + NRF24 | GPIO15, kernel CS1 | Same wiring as RF 2in1 v2 | Documented pinout, hardware test pending |
+| Pingequa CC1101 + NRF24 | GPIO14, kernel CS1 | GDO0=7; NRF24 CS=22 held high and CE=23 held low | Monitor verified by issue #4 reporter on a DIY build; local hardware test pending |
 | M5Stack Cap CC1101 | Kernel CS1, GPIO7 | GDO0=15, RF switch=14, power=26; GDO2 selects the RF path | Documented pinout, hardware test pending |
 
 ### Kernel SPI setup
@@ -226,7 +226,8 @@ appropriate line **after the Cardputer Zero overlay**, under `[all]`.
 | Hat | Overlay line |
 | --- | --- |
 | Kasiin RF 2in1 v1 | `dtoverlay=spi0-2cs,cs0_pin=8,cs1_pin=22` |
-| Kasiin RF 2in1 v2 / Pingequa | `dtoverlay=spi0-2cs,cs0_pin=8,cs1_pin=15` |
+| Kasiin RF 2in1 v2 | `dtoverlay=spi0-2cs,cs0_pin=8,cs1_pin=15` |
+| Pingequa CC1101 + NRF24 | `dtoverlay=spi0-2cs,cs0_pin=8,cs1_pin=14` |
 | M5Stack Cap CC1101 | `dtoverlay=spi0-2cs,cs0_pin=8,cs1_pin=7` |
 
 Use one matching line and restart the device. GPIO8 remains the LCD select.
